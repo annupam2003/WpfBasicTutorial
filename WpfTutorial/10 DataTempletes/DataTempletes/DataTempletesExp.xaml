@@ -1,0 +1,40 @@
+﻿<Window x:Class="DataTempletes.DataTempletesExp"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:DataTempletes"
+        mc:Ignorable="d"
+        Title="DataTempletesExp" Height="450" Width="800">
+   
+    <StackPanel>
+        <Label Content="{Binding emp}">
+            <Label.ContentTemplate>
+                <DataTemplate>
+                    <StackPanel>
+                        <Label Content="{Binding EmpId}"></Label>
+                        <Label Content="{Binding FirstName}"></Label>
+                        <Label Content="{Binding LastName}"></Label>
+                        <Label Content="{Binding Address}"></Label>
+                        <Label Content="{Binding City}"></Label>
+                    </StackPanel>
+                </DataTemplate>
+            </Label.ContentTemplate>
+        </Label>
+        
+        <!--Use ContentPresenter instace of label in Data Template--> 
+        <ContentPresenter Content="{Binding emp}">
+            <ContentPresenter.ContentTemplate>
+                <DataTemplate>
+                    <StackPanel>
+                        <Label Content="{Binding EmpId}"></Label>
+                        <Label Content="{Binding FirstName}"></Label>
+                        <Label Content="{Binding LastName}"></Label>
+                        <Label Content="{Binding Address}"></Label>
+                        <Label Content="{Binding City}"></Label>
+                    </StackPanel>
+                </DataTemplate>
+            </ContentPresenter.ContentTemplate>
+        </ContentPresenter>
+    </StackPanel>
+</Window>

@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Users>
+	<User Id="1">
+		<FName>Auk</FName>
+		<LName>kum</LName>
+		<Gender color="Red">M</Gender>
+		<ContactInfo>
+			<Contact Type="Cell">1800-111-1100</Contact>
+			<Contact Type="Work">1800-111-1100</Contact>
+		</ContactInfo>
+	</User>
+	<User Id="2">
+		<FName>Auk</FName>
+		<LName>kum</LName>
+		<Gender color="Green">F</Gender>
+		<ContactInfo>
+			<Contact Type="Cell">1800-111-1100</Contact>
+			<Contact Type="Work">1800-111-1100</Contact>
+		</ContactInfo>
+	</User>
+	<User Id="3">
+		<FName>Auk</FName>
+		<LName>kum</LName>
+		<Gender color="Blue">M</Gender>
+		<ContactInfo>
+			<Contact Type="Cell">1800-111-1100</Contact>
+			<Contact Type="Work">1800-111-1100</Contact>
+		</ContactInfo>
+	</User>
+	<User Id="4">
+		<FName>Auk</FName>
+		<LName>kum</LName>
+		<Gender color="brown">F</Gender>
+		<ContactInfo>
+			<Contact Type="Cell">1800-111-1100</Contact>
+			<Contact Type="Work">1800-111-1100</Contact>
+		</ContactInfo>
+	</User>
+</Users>

@@ -1,0 +1,56 @@
+﻿<Window x:Class="DataBindings.BasicBinding"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:DataBindings"
+        mc:Ignorable="d"
+        Title="BasicBinding" Height="500" Width="800" Loaded="Window_Loaded">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"></RowDefinition>
+            <RowDefinition Height="2*"></RowDefinition>
+            <RowDefinition Height="*"></RowDefinition>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"></ColumnDefinition>
+            <ColumnDefinition Width="*"></ColumnDefinition>
+        </Grid.ColumnDefinitions>
+        <Slider x:Name="slider" Grid.Row="0" Grid.Column="0" Grid.ColumnSpan="2" Minimum="0" Maximum="100" VerticalAlignment="Center" IsSnapToTickEnabled="True" Margin="10" />
+        <StackPanel Grid.Row="1" Grid.Column="0" >
+            <TextBlock Text="Example 1" ></TextBlock>
+            <TextBlock  HorizontalAlignment="Center" Text="Default Mode Binding" ></TextBlock>
+            <TextBox Width="200"   Text="{Binding ElementName=slider, Path=Value}"  />
+            <TextBlock  HorizontalAlignment="Center" Text="TwoWay Binding" ></TextBlock>
+            <TextBox Width="200"  Text="{Binding ElementName=slider, Path=Value, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"  />
+            <TextBlock  HorizontalAlignment="Center" Text="OneWay Binding" ></TextBlock>
+            <TextBox Width="200"  Text="{Binding ElementName=slider, Path=Value, Mode=OneWay}"  />
+            <TextBlock  HorizontalAlignment="Center" Text="OneWayToSource Binding" ></TextBlock>
+            <TextBox Width="200"  Text="{Binding ElementName=slider, Path=Value, Mode=OneWayToSource, UpdateSourceTrigger=PropertyChanged }"  />
+            <TextBlock  HorizontalAlignment="Center" Text="OneTime Binding" ></TextBlock>
+            <TextBox x:Name="txtOneTime" Width="200"  Text="{Binding ElementName=slider, Path=Value, Mode=OneTime}"  />
+        </StackPanel>
+        <StackPanel Grid.Row="2" Grid.Column="0" Margin="0 10 0 0">
+            <TextBlock Text="Example 2" ></TextBlock>
+            <TextBox x:Name="First" Width="200" Margin="3" />
+            <TextBox x:Name="Second" Width="200"  Text="{Binding ElementName=First, Path=Text, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"  />
+        </StackPanel>
+        <StackPanel Grid.Row="1" Grid.Column="1" Margin="0 10 0 0">
+            <TextBlock Text="Example 3" ></TextBlock> 
+            <ComboBox x:Name="cboxFirst" Width="200" Margin="0 3">
+                <ComboBoxItem>Item4</ComboBoxItem>
+                <ComboBoxItem>Item3</ComboBoxItem>
+                <ComboBoxItem>Item2</ComboBoxItem>
+                <ComboBoxItem>Item1</ComboBoxItem>
+            </ComboBox>
+            <TextBox x:Name="FName" Width="200"  Text="{Binding ElementName=cboxFirst, Path=SelectedItem.Content, Mode=OneWay}"  />
+            <TextBox x:Name="LName" Width="200"  Text="{Binding ElementName=cboxFirst, Path=Text, Mode=TwoWay}"  />
+        </StackPanel>
+        <StackPanel Grid.Row="2" Grid.Column="1" Margin="0 10 0 0">
+            <TextBlock Text="Example 4" ></TextBlock>
+            <CheckBox x:Name="chk1" IsChecked="True" >Button Is Active</CheckBox>
+            <Button x:Name="btn1" IsEnabled="{Binding ElementName=chk1, Path=IsChecked, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" Click="Button_Click" >Show Me</Button>
+            <TextBox x:Name="txtBackColor" Width="200"  Text="{Binding ElementName=btn1, Path=Background, Mode=OneWayToSource, UpdateSourceTrigger=PropertyChanged}"  />
+        </StackPanel>
+    </Grid>
+</Window>

@@ -1,0 +1,21 @@
+﻿<Application x:Class="DynamicResourceApp.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:DynamicResourceApp"
+             StartupUri="MainWindow.xaml">
+    <Application.Resources>
+        
+        <ResourceDictionary>
+            <!-- Global Resources -->
+            <ResourceDictionary.MergedDictionaries>
+                <!-- Default Theme Registration -->
+                <ResourceDictionary Source="Resources/Themes/LightTheme.xaml"/>
+                
+                <ResourceDictionary Source="Resources/Img/LightImage.xaml"/>
+                
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+        
+        
+    </Application.Resources>
+</Application>

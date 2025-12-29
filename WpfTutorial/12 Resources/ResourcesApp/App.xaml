@@ -1,0 +1,15 @@
+﻿<Application x:Class="ResourcesApp.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:ResourcesApp"
+             xmlns:app ="clr-namespace:System;assembly=mscorlib"
+             StartupUri="MainWindow.xaml">
+    <Application.Resources>
+        <SolidColorBrush x:Key="AppBackColor" Color="Blue"></SolidColorBrush>
+        <SolidColorBrush x:Key="AppFontColor" Color="White"></SolidColorBrush>
+        <app:String x:Key="AppString">Application Level Resource</app:String>
+        <Style x:Key="AppFontSize" TargetType="TextBlock" >
+            <Setter Property="FontSize" Value="30"></Setter>
+        </Style>
+    </Application.Resources>
+</Application>

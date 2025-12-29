@@ -1,0 +1,50 @@
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\WpfApp_Layout\bin\Debug\net10.0-windows\WpfApp_Layout.exe
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\WpfApp_Layout\bin\Debug\net10.0-windows\WpfApp_Layout.deps.json
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\WpfApp_Layout\bin\Debug\net10.0-windows\WpfApp_Layout.runtimeconfig.json
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\WpfApp_Layout\bin\Debug\net10.0-windows\WpfApp_Layout.dll
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\WpfApp_Layout\bin\Debug\net10.0-windows\WpfApp_Layout.pdb
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\WpfApp_Layout\obj\Debug\net10.0-windows\GridPanel_Layout.g.cs
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\WpfApp_Layout\obj\Debug\net10.0-windows\MainWindow.g.cs
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\WpfApp_Layout\obj\Debug\net10.0-windows\App.g.cs
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\WpfApp_Layout\obj\Debug\net10.0-windows\WpfApp_Layout_MarkupCompile.cache
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\WpfApp_Layout\obj\Debug\net10.0-windows\WpfApp_Layout_MarkupCompile.lref
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\WpfApp_Layout\obj\Debug\net10.0-windows\GridPanel_Layout.baml
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\WpfApp_Layout\obj\Debug\net10.0-windows\MainWindow.baml
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\WpfApp_Layout\obj\Debug\net10.0-windows\WpfApp_Layout.g.resources
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\WpfApp_Layout\obj\Debug\net10.0-windows\WpfApp_Layout.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\WpfApp_Layout\obj\Debug\net10.0-windows\WpfApp_Layout.AssemblyInfoInputs.cache
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\WpfApp_Layout\obj\Debug\net10.0-windows\WpfApp_Layout.AssemblyInfo.cs
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\WpfApp_Layout\obj\Debug\net10.0-windows\WpfApp_Layout.csproj.CoreCompileInputs.cache
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\WpfApp_Layout\obj\Debug\net10.0-windows\WpfApp_Layout.dll
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\WpfApp_Layout\obj\Debug\net10.0-windows\refint\WpfApp_Layout.dll
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\WpfApp_Layout\obj\Debug\net10.0-windows\WpfApp_Layout.pdb
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\WpfApp_Layout\obj\Debug\net10.0-windows\WpfApp_Layout.genruntimeconfig.cache
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\WpfApp_Layout\obj\Debug\net10.0-windows\ref\WpfApp_Layout.dll
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\02 Layout\WpfApp_Layout\bin\Debug\net10.0-windows\WpfApp_Layout.exe
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\02 Layout\WpfApp_Layout\bin\Debug\net10.0-windows\WpfApp_Layout.deps.json
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\02 Layout\WpfApp_Layout\bin\Debug\net10.0-windows\WpfApp_Layout.runtimeconfig.json
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\02 Layout\WpfApp_Layout\bin\Debug\net10.0-windows\WpfApp_Layout.dll
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\02 Layout\WpfApp_Layout\bin\Debug\net10.0-windows\WpfApp_Layout.pdb
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\02 Layout\WpfApp_Layout\obj\Debug\net10.0-windows\CanvasPanel_Layout.g.cs
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\02 Layout\WpfApp_Layout\obj\Debug\net10.0-windows\DockPanel_Layout.g.cs
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\02 Layout\WpfApp_Layout\obj\Debug\net10.0-windows\GridPanel_Layout.g.cs
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\02 Layout\WpfApp_Layout\obj\Debug\net10.0-windows\StackPanel_Layout.g.cs
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\02 Layout\WpfApp_Layout\obj\Debug\net10.0-windows\WrapPanel_Layout.g.cs
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\02 Layout\WpfApp_Layout\obj\Debug\net10.0-windows\App.g.cs
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\02 Layout\WpfApp_Layout\obj\Debug\net10.0-windows\WpfApp_Layout_MarkupCompile.cache
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\02 Layout\WpfApp_Layout\obj\Debug\net10.0-windows\WpfApp_Layout_MarkupCompile.lref
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\02 Layout\WpfApp_Layout\obj\Debug\net10.0-windows\CanvasPanel_Layout.baml
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\02 Layout\WpfApp_Layout\obj\Debug\net10.0-windows\DockPanel_Layout.baml
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\02 Layout\WpfApp_Layout\obj\Debug\net10.0-windows\GridPanel_Layout.baml
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\02 Layout\WpfApp_Layout\obj\Debug\net10.0-windows\StackPanel_Layout.baml
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\02 Layout\WpfApp_Layout\obj\Debug\net10.0-windows\WrapPanel_Layout.baml
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\02 Layout\WpfApp_Layout\obj\Debug\net10.0-windows\WpfApp_Layout.g.resources
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\02 Layout\WpfApp_Layout\obj\Debug\net10.0-windows\WpfApp_Layout.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\02 Layout\WpfApp_Layout\obj\Debug\net10.0-windows\WpfApp_Layout.AssemblyInfoInputs.cache
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\02 Layout\WpfApp_Layout\obj\Debug\net10.0-windows\WpfApp_Layout.AssemblyInfo.cs
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\02 Layout\WpfApp_Layout\obj\Debug\net10.0-windows\WpfApp_Layout.csproj.CoreCompileInputs.cache
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\02 Layout\WpfApp_Layout\obj\Debug\net10.0-windows\WpfApp_Layout.dll
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\02 Layout\WpfApp_Layout\obj\Debug\net10.0-windows\refint\WpfApp_Layout.dll
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\02 Layout\WpfApp_Layout\obj\Debug\net10.0-windows\WpfApp_Layout.pdb
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\02 Layout\WpfApp_Layout\obj\Debug\net10.0-windows\WpfApp_Layout.genruntimeconfig.cache
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\02 Layout\WpfApp_Layout\obj\Debug\net10.0-windows\ref\WpfApp_Layout.dll

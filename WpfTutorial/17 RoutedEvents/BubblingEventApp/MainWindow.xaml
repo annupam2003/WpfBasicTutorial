@@ -1,0 +1,26 @@
+﻿<Window x:Class="BubblingEventApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:BubblingEventApp"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800" ButtonBase.Click="Window_Click">
+    <Grid Margin="50">
+        <StackPanel ButtonBase.Click="StackPanel_Click" >
+            <StackPanel>
+                <TextBlock> Bubbling: Parent reacts after child.
+                </TextBlock>
+                <TextBlock> starts at the source element (the control where the event occurs) and then travels upward through the element tree until it reaches the root.
+                </TextBlock>
+                <TextBlock>Purpose: They allow parent elements to react after the child element has processed the event.
+                </TextBlock>
+            </StackPanel>
+            <Button x:Name="Btn" Margin="0 20" Content="Bubbling Evend" Click="Btn_Click"></Button>
+            <TextBlock>You can stop the bubbling by setting e.Handled = true in the child’s event handler.
+            </TextBlock>
+            <Button x:Name="BtnStop" Margin="0 20" Content="Bubbling Evend Stop" Click="BtnStop_Click"></Button>
+            <TextBlock x:Name="count"></TextBlock>
+        </StackPanel>
+    </Grid>
+</Window>

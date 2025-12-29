@@ -1,0 +1,44 @@
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\WpfAppDefault\bin\Debug\net10.0-windows\WpfAppDefault.exe
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\WpfAppDefault\bin\Debug\net10.0-windows\WpfAppDefault.deps.json
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\WpfAppDefault\bin\Debug\net10.0-windows\WpfAppDefault.runtimeconfig.json
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\WpfAppDefault\bin\Debug\net10.0-windows\WpfAppDefault.dll
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\WpfAppDefault\bin\Debug\net10.0-windows\WpfAppDefault.pdb
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\WpfAppDefault\obj\Debug\net10.0-windows\MainWindow.g.cs
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\WpfAppDefault\obj\Debug\net10.0-windows\App.g.cs
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\WpfAppDefault\obj\Debug\net10.0-windows\WpfAppDefault_MarkupCompile.cache
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\WpfAppDefault\obj\Debug\net10.0-windows\WpfAppDefault_MarkupCompile.lref
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\WpfAppDefault\obj\Debug\net10.0-windows\MainWindow.baml
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\WpfAppDefault\obj\Debug\net10.0-windows\WpfAppDefault.g.resources
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\WpfAppDefault\obj\Debug\net10.0-windows\WpfAppDefault.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\WpfAppDefault\obj\Debug\net10.0-windows\WpfAppDefault.AssemblyInfoInputs.cache
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\WpfAppDefault\obj\Debug\net10.0-windows\WpfAppDefault.AssemblyInfo.cs
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\WpfAppDefault\obj\Debug\net10.0-windows\WpfAppDefault.csproj.CoreCompileInputs.cache
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\WpfAppDefault\obj\Debug\net10.0-windows\WpfAppDefault.dll
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\WpfAppDefault\obj\Debug\net10.0-windows\refint\WpfAppDefault.dll
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\WpfAppDefault\obj\Debug\net10.0-windows\WpfAppDefault.pdb
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\WpfAppDefault\obj\Debug\net10.0-windows\WpfAppDefault.genruntimeconfig.cache
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\WpfAppDefault\obj\Debug\net10.0-windows\ref\WpfAppDefault.dll
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\WpfAppDefault\obj\Debug\net10.0-windows\WpfWindow.g.cs
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\WpfAppDefault\obj\Debug\net10.0-windows\WpfWindow.baml
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\01 Default\WpfAppDefault\bin\Debug\net10.0-windows\WpfAppDefault.exe
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\01 Default\WpfAppDefault\bin\Debug\net10.0-windows\WpfAppDefault.deps.json
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\01 Default\WpfAppDefault\bin\Debug\net10.0-windows\WpfAppDefault.runtimeconfig.json
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\01 Default\WpfAppDefault\bin\Debug\net10.0-windows\WpfAppDefault.dll
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\01 Default\WpfAppDefault\bin\Debug\net10.0-windows\WpfAppDefault.pdb
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\01 Default\WpfAppDefault\obj\Debug\net10.0-windows\MainWindow.g.cs
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\01 Default\WpfAppDefault\obj\Debug\net10.0-windows\WpfWindow.g.cs
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\01 Default\WpfAppDefault\obj\Debug\net10.0-windows\App.g.cs
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\01 Default\WpfAppDefault\obj\Debug\net10.0-windows\WpfAppDefault_MarkupCompile.cache
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\01 Default\WpfAppDefault\obj\Debug\net10.0-windows\WpfAppDefault_MarkupCompile.lref
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\01 Default\WpfAppDefault\obj\Debug\net10.0-windows\MainWindow.baml
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\01 Default\WpfAppDefault\obj\Debug\net10.0-windows\WpfWindow.baml
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\01 Default\WpfAppDefault\obj\Debug\net10.0-windows\WpfAppDefault.g.resources
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\01 Default\WpfAppDefault\obj\Debug\net10.0-windows\WpfAppDefault.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\01 Default\WpfAppDefault\obj\Debug\net10.0-windows\WpfAppDefault.AssemblyInfoInputs.cache
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\01 Default\WpfAppDefault\obj\Debug\net10.0-windows\WpfAppDefault.AssemblyInfo.cs
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\01 Default\WpfAppDefault\obj\Debug\net10.0-windows\WpfAppDefault.csproj.CoreCompileInputs.cache
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\01 Default\WpfAppDefault\obj\Debug\net10.0-windows\WpfAppDefault.dll
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\01 Default\WpfAppDefault\obj\Debug\net10.0-windows\refint\WpfAppDefault.dll
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\01 Default\WpfAppDefault\obj\Debug\net10.0-windows\WpfAppDefault.pdb
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\01 Default\WpfAppDefault\obj\Debug\net10.0-windows\WpfAppDefault.genruntimeconfig.cache
+C:\Users\DEEPANSHU\source\repos\WpfTutorial\WpfTutorial\01 Default\WpfAppDefault\obj\Debug\net10.0-windows\ref\WpfAppDefault.dll

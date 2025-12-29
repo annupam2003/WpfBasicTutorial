@@ -1,0 +1,22 @@
+﻿<Window x:Class="ViewModels.ViewModeDataBinding"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ViewModels"
+        xmlns:mod="clr-namespace:ViewModels.Model"
+        mc:Ignorable="d"
+        Title="ViewModeDataBinding" Height="450" Width="800">
+    <Window.DataContext>
+        <mod:Employee></mod:Employee>
+    </Window.DataContext>
+    <StackPanel>
+        <TextBlock TextWrapping="WrapWithOverflow"> Data getting throught ViewModel and Viewing data throught Model(Which is not property of ViewModel). 
+            means ViewMode use for as a data transfer and Model use for data present. 
+        </TextBlock>
+        <Label Content="{Binding EmployeeId }"></Label>
+        <Label Content="{Binding Name }"></Label>
+        <Label Content="{Binding Department }"></Label>
+        <Label Content="{Binding Address }"></Label>
+    </StackPanel>
+</Window>

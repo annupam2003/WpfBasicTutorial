@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DEEPANSHU\\source\\repos\\WpfTutorial\\WpfTutorial\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{143F7CC2-A497-4E8D-8DF4-369EFC50D507}|05 DataBinding\\DataBindings\\DataBindings.csproj|c:\\users\\deepanshu\\source\\repos\\wpftutorial\\wpftutorial\\05 databinding\\databindings\\comboboxbinding.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{143F7CC2-A497-4E8D-8DF4-369EFC50D507}|05 DataBinding\\DataBindings\\DataBindings.csproj|solutionrelative:05 databinding\\databindings\\comboboxbinding.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{143F7CC2-A497-4E8D-8DF4-369EFC50D507}|05 DataBinding\\DataBindings\\DataBindings.csproj|c:\\users\\deepanshu\\source\\repos\\wpftutorial\\wpftutorial\\05 databinding\\databindings\\comboboxbinding.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{143F7CC2-A497-4E8D-8DF4-369EFC50D507}|05 DataBinding\\DataBindings\\DataBindings.csproj|solutionrelative:05 databinding\\databindings\\comboboxbinding.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ComboBoxBinding.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\DEEPANSHU\\source\\repos\\WpfTutorial\\WpfTutorial\\05 DataBinding\\DataBindings\\ComboBoxBinding.xaml.cs",
+              "RelativeDocumentMoniker": "05 DataBinding\\DataBindings\\ComboBoxBinding.xaml.cs",
+              "ToolTip": "C:\\Users\\DEEPANSHU\\source\\repos\\WpfTutorial\\WpfTutorial\\05 DataBinding\\DataBindings\\ComboBoxBinding.xaml.cs",
+              "RelativeToolTip": "05 DataBinding\\DataBindings\\ComboBoxBinding.xaml.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAcwCsAAABmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T16:53:41.01Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ComboBoxBinding.xaml",
+              "DocumentMoniker": "C:\\Users\\DEEPANSHU\\source\\repos\\WpfTutorial\\WpfTutorial\\05 DataBinding\\DataBindings\\ComboBoxBinding.xaml",
+              "RelativeDocumentMoniker": "05 DataBinding\\DataBindings\\ComboBoxBinding.xaml",
+              "ToolTip": "C:\\Users\\DEEPANSHU\\source\\repos\\WpfTutorial\\WpfTutorial\\05 DataBinding\\DataBindings\\ComboBoxBinding.xaml",
+              "RelativeToolTip": "05 DataBinding\\DataBindings\\ComboBoxBinding.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-16T16:52:49.68Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

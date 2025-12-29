@@ -1,0 +1,44 @@
+﻿<Window x:Class="Styles.ControlLevel"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Styles"
+        mc:Ignorable="d"
+        Title="ControlLevel" Height="450" Width="800">
+    <StackPanel Margin="10">
+        <TextBlock Text="My Text Block 1">
+            <TextBlock.Style>
+                <Style >
+                    <Setter Property="TextBlock.FontSize" Value="30"></Setter>
+                    <Setter Property="TextBlock.Background" Value="Blue"></Setter>
+                    <Setter Property="TextBlock.Foreground" Value="White"></Setter>
+                    <Setter Property="TextBlock.Margin" Value="10"></Setter>
+                    <Setter Property="TextBlock.Padding" Value="0 10"></Setter>
+                </Style>
+            </TextBlock.Style>
+        </TextBlock>
+        <TextBlock Text="My Text Block 2">
+            <TextBlock.Style>
+                <Style TargetType="TextBlock">
+                    <Setter Property="FontSize" Value="30"></Setter>
+                    <Setter Property="Background" Value="Red"></Setter>
+                    <Setter Property="Foreground" Value="White"></Setter>
+                    <Setter Property="Margin" Value="10"></Setter>
+                    <Setter Property="Padding" Value="0 10"></Setter>
+                </Style>
+            </TextBlock.Style>
+        </TextBlock>
+        <Button Content="My Button">
+            <Button.Style>
+                <Style TargetType="Button">
+                    <Setter Property="FontSize" Value="30"></Setter>
+                    <Setter Property="Foreground" Value="Blue"></Setter>
+                    <Setter Property="Margin" Value="10"></Setter>
+                    <Setter Property="Padding" Value="0 10"></Setter>
+                    <Setter Property="Width" Value="200"></Setter>
+                </Style>
+            </Button.Style>
+        </Button>
+    </StackPanel>
+</Window>

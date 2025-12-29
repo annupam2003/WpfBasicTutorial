@@ -1,0 +1,7 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" >
+
+    <BitmapImage UriSource = "pack://application:,,,/assets/images/win-7zip.png" x:Key="imgZip"/>
+    <BitmapImage UriSource = "pack://application:,,,/assets/images/win-avg.png" x:Key="imgAvg"/>
+
+</ResourceDictionary>

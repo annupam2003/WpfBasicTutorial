@@ -1,0 +1,18 @@
+﻿<Window x:Class="CommandApp2.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:CommandApp2"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Window.Resources>
+        <local:ViewModel x:Key="vm"></local:ViewModel>
+    </Window.Resources>
+    <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+        <Button x:Name="btnInsert" Content="Insert" Margin="10" Padding="10" CommandParameter="Insert" Command="{Binding MyCommand ,Source={StaticResource vm}}"/>
+        <Button x:Name="btnUpdate" Content="Update" Margin="10" Padding="10" CommandParameter="Update" Command="{Binding MyCommand ,Source={StaticResource vm}}"/>
+        <Button x:Name="btnDelete" Content="Delete" Margin="10" Padding="10" CommandParameter="Delete" Command="{Binding MyCommand ,Source={StaticResource vm}}"/>
+        <Button x:Name="btnSearch" Content="Search" Margin="10" Padding="10" CommandParameter="Search" Command="{Binding MyCommand ,Source={StaticResource vm}}"/>
+    </StackPanel>
+</Window>

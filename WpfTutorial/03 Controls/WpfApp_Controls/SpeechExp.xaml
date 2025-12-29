@@ -1,0 +1,13 @@
+﻿<Window x:Class="WpfApp_Controls.SpeechExp"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp_Controls"
+        mc:Ignorable="d"
+        Title="SpeechExp" Height="450" Width="800">
+    <StackPanel> 
+        <TextBox x:Name="txt" Height="100" Width="600" Margin="10"></TextBox>
+        <Button x:Name="btn" Content="Speech" Width="100" Margin="10" Click="btn_Click"></Button>
+    </StackPanel>   
+</Window>

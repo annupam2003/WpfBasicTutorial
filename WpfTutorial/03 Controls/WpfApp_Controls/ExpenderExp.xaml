@@ -1,0 +1,29 @@
+﻿<Window x:Class="WpfApp_Controls.ExpenderExp"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp_Controls"
+        mc:Ignorable="d"
+        Title="ExpenderExp" Height="450" Width="800">
+    <StackPanel>
+        <Expander Header="Click to Expand" HorizontalAlignment="left" ExpandDirection="Up">
+            <TextBlock TextWrapping="Wrap">
+                You can set the content area of an Expander control to expand in one of four directions (Down, Up, Left, or Right) by using the ExpandDirection property. When the content area is collapsed, only the ExpanderHeader and its toggle button appear. A Button control that displays a directional arrow is used as a toggle button to expand or collapse the content area. When expanded, the Expander tries to display all of its content in a window-like area.
+            </TextBlock>
+        </Expander>
+        <Expander IsExpanded="True"
+            HorizontalAlignment="left" 
+                  ExpandDirection="Up"
+                  Background="Azure" >
+            <Expander.Header>
+                <BulletDecorator>
+                    <TextBlock>New Header</TextBlock>
+                </BulletDecorator>
+            </Expander.Header>
+            <TextBlock TextWrapping="Wrap">
+        You can set the content area of an Expander control to expand in one of four directions (Down, Up, Left, or Right) by using the ExpandDirection property. When the content area is collapsed, only the ExpanderHeader and its toggle button appear. A Button control that displays a directional arrow is used as a toggle button to expand or collapse the content area. When expanded, the Expander tries to display all of its content in a window-like area.
+            </TextBlock>
+        </Expander>
+    </StackPanel>
+</Window>

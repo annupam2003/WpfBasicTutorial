@@ -1,0 +1,47 @@
+﻿<Window x:Class="DataBindings.ComboBoxBinding"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:DataBindings"
+        xmlns:emp="clr-namespace:DataBindings.Models"
+        mc:Ignorable="d"
+        Title="ComboBoxBinding" Height="450" Width="800">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+        </Grid.RowDefinitions>
+        <StackPanel Grid.Row="0" Grid.Column="0">
+            <ComboBox x:Name="cBox1" IsSynchronizedWithCurrentItem="True" DisplayMemberPath="FirstName" SelectedValuePath="EmpId" />
+            <TextBlock Text="{Binding ElementName=cBox1, Path=SelectedItem.EmpId, Mode=OneWay}"></TextBlock>
+            <TextBlock Text="{Binding ElementName=cBox1, Path=SelectedItem.FirstName, Mode=OneWay}"></TextBlock>
+            <TextBlock Text="{Binding ElementName=cBox1, Path=SelectedItem.LastName, Mode=OneWay}"></TextBlock>
+            <TextBlock Text="{Binding ElementName=cBox1, Path=SelectedItem.Address, Mode=OneWay}"></TextBlock>
+            <TextBlock Text="{Binding ElementName=cBox1, Path=SelectedItem.City, Mode=OneWay}"></TextBlock>
+        </StackPanel>
+        
+        <StackPanel Grid.Row="0" Grid.Column="1">
+            <ComboBox x:Name="cBox2" ItemsSource="{Binding}" DisplayMemberPath="FirstName" SelectedValuePath="EmpId" SelectionChanged="cBox2_SelectionChanged" />
+        </StackPanel>
+        
+        <StackPanel x:Name="Spnl3" Grid.Row="1" Grid.Column="0">
+            <ComboBox x:Name="cBox3" IsSynchronizedWithCurrentItem="True" ItemsSource="{Binding}" DisplayMemberPath="FirstName" SelectedValuePath="EmpId" SelectionChanged="ComboBox_SelectionChanged" />
+            <StackPanel x:Name="Spnl4" >
+                <StackPanel.DataContext>
+                    <emp:Employee></emp:Employee>
+                </StackPanel.DataContext>
+                <TextBlock Text="{Binding EmpId, Mode=OneWay}"></TextBlock>
+                <TextBlock Text="{Binding FirstName, Mode=OneWay}"></TextBlock>
+                <TextBlock Text="{Binding LastName, Mode=OneWay}"></TextBlock>
+                <TextBlock Text="{Binding Address, Mode=OneWay}"></TextBlock>
+                <TextBlock Text="{Binding City, Mode=OneWay}"></TextBlock>
+            </StackPanel>
+
+        </StackPanel>
+    </Grid>
+</Window>

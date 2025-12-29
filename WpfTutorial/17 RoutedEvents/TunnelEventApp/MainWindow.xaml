@@ -1,0 +1,20 @@
+﻿<Window x:Class="TunnelEventApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:TunnelEventApp"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <StackPanel Margin="50" PreviewMouseDown="StackPanel_PreviewMouseDown" >
+        <TextBlock>Tunneling - Parent intercepts before child.
+        </TextBlock>
+        <TextBlock HorizontalAlignment="Center" TextWrapping="Wrap" >starts at the application root and moves downward through the visual tree until it reaches the element that raised the event.
+        </TextBlock>
+        <TextBlock HorizontalAlignment="Center">Naming Convention: Tunneling events are usually prefixed with
+        </TextBlock>
+        <TextBlock HorizontalAlignment="Center">Purpose: They give parent controls a chance to handle or suppress an event before the child control acts on it.</TextBlock>
+        <Button Content="Click Me" Margin="100" PreviewMouseDown="Button_PreviewMouseDown" />
+    </StackPanel>
+
+</Window>

@@ -1,0 +1,17 @@
+﻿<Window x:Class="UserControlApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:UserControlApp"
+        xmlns:lib="clr-namespace:UserControlLib;assembly=UserControlLib"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="500" Width="800">
+    <StackPanel>
+        <local:UserControlCustom Margin="10"></local:UserControlCustom>
+        <lib:UserControlLibCustom Margin="10"></lib:UserControlLibCustom>
+        <lib:UserControlGetSet Margin="0 10" txtText="First Text" imgSource="/media.png" lblContent="Dispaly User"/>
+        <lib:UserControlGetSet Margin="0 10" txtText="Second Text" imgSource="/Untitled.png" lblContent="User Info"/>
+        <lib:UserControlGetSet x:Name="UC" Margin="0 10"/>
+    </StackPanel>
+</Window>

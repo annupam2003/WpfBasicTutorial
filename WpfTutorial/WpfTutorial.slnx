@@ -1,0 +1,66 @@
+<Solution>
+  <Folder Name="/01 Default/">
+    <Project Path="01 Default/WpfAppDefault/WpfAppDefault.csproj" />
+  </Folder>
+  <Folder Name="/02 Layout/">
+    <Project Path="02 Layout/WpfApp_Layout/WpfApp_Layout.csproj" />
+  </Folder>
+  <Folder Name="/03 Controls/">
+    <Project Path="03 Controls/WpfApp_Controls/WpfApp_Controls.csproj" Id="6d328aba-8060-42a7-9a84-ac26cff55db1" />
+  </Folder>
+  <Folder Name="/05 DataBinding/">
+    <Project Path="05 DataBinding/DataBindings/DataBindings.csproj" Id="143f7cc2-a497-4e8d-8df4-369efc50d507" />
+  </Folder>
+  <Folder Name="/06 AssemblyBinding/">
+    <Project Path="06 AssemblyBinding/AssemblyBinding/AssemblyBinding.csproj" Id="155fb8c2-565d-470d-b6d9-0ea2de822b7f" />
+  </Folder>
+  <Folder Name="/07 INotifyPropertyChange/">
+    <Project Path="07 INotifyPropertyChange/PropertyChangeNotify/PropertyChangeNotify.csproj" Id="0ed7dd6f-537a-4917-826f-3dc0ba63158e" />
+  </Folder>
+  <Folder Name="/08 ObservableCollections/">
+    <Project Path="08 ObservableCollections/ObservableCollectionDemo/ObservableCollectionDemo.csproj" Id="edcc8778-8f33-4eeb-8270-0063c0022a10" />
+  </Folder>
+  <Folder Name="/09 Styles/">
+    <Project Path="09 Styles/Styles/Styles.csproj" Id="983f96aa-8dd6-433c-86be-a89c6f1b9d33" />
+  </Folder>
+  <Folder Name="/10 DataTempletes/">
+    <Project Path="10 DataTempletes/DataTempletes/DataTempletes.csproj" Id="1a7f7f78-12d1-4f0f-950d-c507ad9463f0" />
+  </Folder>
+  <Folder Name="/11 ViewModels/">
+    <Project Path="11 ViewModels/ViewModels/ViewModels.csproj" Id="9a978daf-de2a-4ab2-9c72-0085ba063d93" />
+  </Folder>
+  <Folder Name="/12 Resources/">
+    <Project Path="12 Resources/DynamicResourceApp/DynamicResourceApp.csproj" Id="0a4c0e86-ab10-4596-ab4a-569cb55ff91c" />
+    <Project Path="12 Resources/ResourcesApp/ResourcesApp.csproj" Id="894ce738-19d1-4ccc-805c-4ced100d3c81" />
+  </Folder>
+  <Folder Name="/13 Triggers/">
+    <File Path="ReadMe.txt" />
+    <Project Path="13 Triggers/DataTriggerApp/DataTriggerApp.csproj" Id="210387dc-1240-4a9b-bd8a-d8ee0ec3cf9b" />
+    <Project Path="13 Triggers/EventTriggerApp/EventTriggerApp.csproj" Id="621d2524-9bb3-43fd-a133-5c899dcbcec7" />
+    <Project Path="13 Triggers/MultiDataTriggerApp/MultiDataTriggerApp.csproj" Id="be5ab362-e63a-4251-a8bf-9e75c2abf7df" />
+    <Project Path="13 Triggers/PropertyTriggerApp/PropertyTriggerApp.csproj" Id="e2c75530-9a1f-43d6-a1c9-9e481e664569" />
+    <Project Path="13 Triggers/TriggerBasicExample/TriggerBasicExample.csproj" Id="e09b210e-0526-4960-81af-94c1020c6753" />
+  </Folder>
+  <Folder Name="/14 UserControl/">
+    <Project Path="14 UserControl/UserControlApp/UserControlApp.csproj" Id="91b0b460-9159-459c-b798-0a5b65f16f4c" />
+    <Project Path="14 UserControl/UserControlLib/UserControlLib.csproj" Id="18247888-2ca3-465a-a2f2-bc784fc58e30" />
+  </Folder>
+  <Folder Name="/15 CustomControl/">
+    <Project Path="15 CustomControl/CustomControlApp/CustomControlApp.csproj" Id="3f7b1788-e7bd-44d1-9e7d-f1acbaa7f2d1" />
+    <Project Path="15 CustomControl/CustomControlLib/CustomControlLib.csproj" Id="7ebfe870-c686-44a7-9a36-1d07d9b681f2" />
+  </Folder>
+  <Folder Name="/16 HostingWindowFormsControl/">
+    <Project Path="16 HostingWindowFormsControl/WinHostingApp/WinHostingApp.csproj" Id="41dcfc2f-671a-4f45-a032-8818b21ede15" />
+  </Folder>
+  <Folder Name="/17 RoutedEvents/">
+    <Project Path="17 RoutedEvents/BubblingEventApp/BubblingEventApp.csproj" Id="98a5287a-f951-4eef-a18c-5b4510b0c648" />
+    <Project Path="17 RoutedEvents/DirectEventApp/DirectEventApp.csproj" Id="5aa71d65-bd96-4722-911d-43811d0c896f" />
+    <Project Path="17 RoutedEvents/TunnelEventApp/TunnelEventApp.csproj" Id="304d858d-8216-4c69-86fd-d8f5bd8fd31d" />
+  </Folder>
+  <Folder Name="/18 DependancyProperty/" />
+  <Folder Name="/19 MVVM/">
+    <Project Path="19 MVVM/CommandApp/CommandApp.csproj" Id="242986d4-5fb3-4064-afe0-bf5f39f09244" />
+    <Project Path="19 MVVM/CommandApp2/CommandApp2.csproj" Id="cd8afb59-ae2d-479d-a0b9-af8941d161ec" />
+    <Project Path="19 MVVM/CurdProj/CurdProj.csproj" Id="ef3d7d04-0f4e-477e-b69f-3f683fd33f54" />
+  </Folder>
+</Solution>

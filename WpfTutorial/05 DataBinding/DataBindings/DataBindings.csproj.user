@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup />
+  <ItemGroup>
+    <Compile Update="BasicBinding.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="ComboBoxBinding.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="DataGridBinding.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="ListBoxXmlBinding.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="ListViewXmlBinding.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="ModelBinding.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="TreeViewXmlBinding.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="XmlDataBinding.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
